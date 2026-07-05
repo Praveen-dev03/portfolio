@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useScrollSpy } from "../hooks/useScrollSpy.js";
 
 const LINKS = [
@@ -12,6 +12,13 @@ const LINKS = [
 export default function Navbar({ theme, onToggleTheme }) {
   const { activeId, scrolled } = useScrollSpy(LINKS.map((l) => l.id));
   const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [menuOpen]);
 
   return (
     <header id="navbar" className={scrolled ? "scrolled" : ""}>

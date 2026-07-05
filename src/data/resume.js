@@ -18,7 +18,7 @@ export const profile = {
 
 export const experience = [
   {
-    role: "Full Stack Developer Intern",
+    role: "Full Stack Developer",
     company: "Sirpi Products and Services · Bangalore, India",
     date: "Feb 2026 – Present",
     points: [
