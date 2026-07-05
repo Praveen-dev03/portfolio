@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-const BOOT_STEPS = ["booting up", "compiling assets", "loading modules", "connecting to github", "rendering universe"];
+const BOOT_STEPS = ["Booting up", "Compiling assets", "Loading modules", "Finalizing"];
 
 export default function BootLoader({ onDone }) {
   const [doneSteps, setDoneSteps] = useState([]);
