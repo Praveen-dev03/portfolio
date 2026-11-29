@@ -6,6 +6,7 @@ export const profile = {
   github: "https://github.com/Praveen-dev03",
   githubUser: "Praveen-dev03",
   linkedin: "https://www.linkedin.com/in/praveenm",
+  photo: "/profile.jpg",
   roles: [
     "AI / LLM ENGINEER",
     "BACKEND DEVELOPER",

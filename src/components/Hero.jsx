@@ -10,7 +10,15 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="hero-grid">
         <div className="hero-left">
-          <Reveal as="div" className="hero-type">
+          <Reveal as="div" className="hero-photo-wrap">
+            <div className="hero-photo-ring">
+              <img className="hero-photo" src={profile.photo} alt={profile.name} width="132" height="132" />
+            </div>
+            <span className="hero-status">
+              <span className="hero-status-dot"></span>Open to opportunities
+            </span>
+          </Reveal>
+          <Reveal as="div" className="hero-type" delay={30}>
             <span className="type-prefix">I'M </span>
             <span id="typewriter">{typed}</span>
             <span className="type-caret">|</span>

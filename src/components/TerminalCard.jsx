@@ -1,6 +1,21 @@
 import { useEffect, useState } from "react";
 
-const TECH_STACK = ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Docker"];
+const TECH_STACK = [
+  "Python",
+  "FastAPI",
+  "LLMs",
+  "RAG",
+  "LangChain",
+  "Ollama",
+  "Guardrails",
+  "PostgreSQL",
+  "pgvector",
+  "Redis",
+  "Celery",
+  "React",
+  "TypeScript",
+  "Docker",
+];
 
 const STEPS = [
   { cmd: "whoami", type: "text", output: "Praveen M" },

@@ -42,9 +42,8 @@ export default function Navbar({ theme, onToggleTheme }) {
           <li>
             <a
               href="/Praveen-Resume.pdf"
+              download="Praveen_M_Resume.pdf"
               className="nav-link resume-link"
-              target="_blank"
-              rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
             >
               Resume
