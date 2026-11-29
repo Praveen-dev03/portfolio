@@ -17,10 +17,10 @@ export default function Hero() {
           </Reveal>
           <Reveal as="h1" className="hero-name" delay={60}>{profile.name}</Reveal>
           <Reveal as="p" className="hero-sub" delay={120}>
-            AI-focused Software Engineer with 2 years of experience in <strong>LLM integration</strong>,{" "}
-            <strong>RAG pipelines</strong>, and <strong>real-time distributed systems</strong>. I build scalable AI
-            applications with FastAPI, React and modern ML frameworks — improving system efficiency and automating
-            workflows with intelligent systems.
+            AI-first Backend and Full Stack Developer with ~3 years of experience. I build Python and FastAPI systems
+            end to end, from <strong>RAG and LLM features</strong> with guardrails and evaluation to{" "}
+            <strong>async workers</strong> (Celery, Redis) and <strong>secure role-based APIs</strong> on PostgreSQL,
+            with React and TypeScript on the front end.
           </Reveal>
           <Reveal as="div" className="hero-cta" delay={180}>
             <a href="#projects" className="btn btn-primary">View Projects</a>

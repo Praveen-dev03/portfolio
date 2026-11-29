@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 
-const TECH_STACK = ["Python", "React", "FastAPI", "TypeScript", "LangChain", "Docker"];
+const TECH_STACK = ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "Docker"];
 
 const STEPS = [
   { cmd: "whoami", type: "text", output: "Praveen M" },
-  { cmd: "cat role.txt", type: "text", output: "AI-Focused Software Engineer" },
+  { cmd: "cat role.txt", type: "text", output: "AI-first Backend & Full Stack Developer" },
   { cmd: "ls tech-stack/", type: "pills", output: TECH_STACK },
 ];
 
